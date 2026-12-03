@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Brand typography and base colors */
+    --bourke-limestone: #F6F1E7;
+    --bourke-ink: #1C1917;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bourke-limestone);
+    color: var(--bourke-ink);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Inspired by Bourke Street Flagship neon coral & deep cobalt entrance portal framed in warm terracotta */
+.telstra-hero-gradient {
+  background:
+    radial-gradient(circle at 90% 18%, rgba(242, 91, 67, 0.44) 0%, rgba(200, 82, 46, 0.2) 28%, transparent 54%),
+    radial-gradient(circle at 12% 88%, rgba(200, 82, 46, 0.22) 0%, transparent 42%),
+    radial-gradient(circle at 70% 88%, rgba(86, 194, 250, 0.26) 0%, transparent 46%),
+    linear-gradient(135deg, #071636 0%, #0D2853 46%, #0054B4 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
