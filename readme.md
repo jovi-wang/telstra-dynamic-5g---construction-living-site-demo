@@ -145,6 +145,14 @@ Selecting **Protect all?** exposes the intended constraint:
 
 > “When everything's on one slice, nothing is prioritised. Pick one priority to protect today—multi-slice is on the roadmap and will be released soon.”
 
+### Camera feed and traffic steering
+
+![CAM-04 safety-camera contention and the protected 1080p HD feed after Traffic Steering is activated](./camera-view.png)
+
+### Live construction-site simulator
+
+![Interactive living-site simulator showing construction workloads, direct 5G devices, the Cradlepoint gateway, and the Telstra 5G tower](./live-site-simulator.png)
+
 ## 7. Handover and resilience
 
 At `Week 70+`, the canvas changes to a completed hospital at night and adds an ambulance scene. The user can:
@@ -249,6 +257,8 @@ The main animation honours `prefers-reduced-motion` and the interface pairs impo
 ```text
 .
 ├── image.png                         # README visual context
+├── camera-view.png                   # Camera-feed and traffic-steering demo view
+├── live-site-simulator.png           # Interactive site-network demo view
 ├── readme.md                         # Single project proposal + implementation guide
 ├── package.json
 ├── public/
